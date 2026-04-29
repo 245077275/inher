@@ -1,0 +1,49 @@
+#
+#
+# class Gradepa:
+#     def __init__(self):
+#         self.kungfu="roudao"
+#         self.money=200000
+#
+#     def fight(self):
+#         print("fight in roudao")
+#
+# class Son(Gradepa):
+#     def __init__(self):
+#         self.kungfu="sanda"
+#
+#     def fight(self):
+#         print("fight in sanda")
+#
+#     def fight_2(self):
+#         Gradepa.__init__(self)
+#         Gradepa.fight(self)
+#
+# son=Son()
+# son.fight_2()
+
+
+#
+# class Gradepa:
+#     def __init__(self):
+#         self.kungfu="roudao"
+#         self._money_=200000
+#
+#     def fight(self):
+#         print("fight in roudao")
+#
+# class Son(Gradepa):
+#     def __init__(self):
+#         self.kungfu="sanda"
+#
+#     def fight(self):
+#         print("fight in sanda")
+#
+#     def fight_2(self):
+#         Gradepa.__init__(self)
+#         Gradepa.fight(self)
+#
+# son=Son()
+# son.fight_2()
+# print(son.money)
+#
